@@ -1,6 +1,6 @@
 # Food Image Classification for Calories & Protein Estimation (MobileNetV2)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bangganteng/food-ai/blob/main/notebooks/food_classifier.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akslzero/food-ml/blob/main/FOOD_CNN.ipynb)
 
 ## Overview
 Project machine learning untuk mengklasifikasikan gambar makanan dan mengestimasi nilai kalori serta protein
